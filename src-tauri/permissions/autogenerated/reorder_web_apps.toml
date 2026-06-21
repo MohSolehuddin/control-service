@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-reorder-web-apps"
+description = "Enables the reorder_web_apps command without any pre-configured scope."
+commands.allow = ["reorder_web_apps"]
+
+[[permission]]
+identifier = "deny-reorder-web-apps"
+description = "Denies the reorder_web_apps command without any pre-configured scope."
+commands.deny = ["reorder_web_apps"]

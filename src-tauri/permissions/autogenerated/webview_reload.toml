@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-webview-reload"
+description = "Enables the webview_reload command without any pre-configured scope."
+commands.allow = ["webview_reload"]
+
+[[permission]]
+identifier = "deny-webview-reload"
+description = "Denies the webview_reload command without any pre-configured scope."
+commands.deny = ["webview_reload"]

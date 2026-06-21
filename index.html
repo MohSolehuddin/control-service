@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#1a1a2e" />
+  <title>Control Service</title>
+  <link rel="stylesheet" href="src/styles/main.css" />
+</head>
+<body>
+
+  <!-- ===================================================================== -->
+  <!-- SCREEN 1: LOGIN                                                       -->
+  <!-- ===================================================================== -->
+  <div id="screen-login" class="screen active">
+    <div class="login-container">
+      <div class="logo">
+        <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+          <rect width="64" height="64" rx="16" fill="#16213e"/>
+          <path d="M20 44V20h8l8 12 8-12h8v24h-8V30l-8 12-8-12v14h-8z" fill="#0f3460"/>
+        </svg>
+      </div>
+      <h1>Control Service</h1>
+      <p class="subtitle">Your self-hosted dashboard</p>
+
+      <form id="login-form" class="login-form">
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter username" autocomplete="username" required />
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter password" autocomplete="current-password" required />
+        </div>
+        <div class="checkbox-group">
+          <input type="checkbox" id="remember-me" />
+          <label for="remember-me">Remember me</label>
+        </div>
+        <button type="submit" id="btn-login" class="btn btn-primary">Sign In</button>
+        <p id="login-error" class="error-msg hidden"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SCREEN 2: DASHBOARD (dynamic tabs)                                    -->
+  <!-- ===================================================================== -->
+  <div id="screen-dashboard" class="screen">
+    <nav id="nav-bar" class="nav-bar">
+      <!-- JS injects: Home tab + one tab per web app + Add button -->
+    </nav>
+    <div id="tab-content" class="tab-content">
+      <!-- JS injects: Profile panel + one webview panel per web app -->
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL: Add / Edit Web App                                             -->
+  <!-- ===================================================================== -->
+  <div id="modal-webapp" class="modal-overlay hidden">
+    <div class="modal-card">
+      <h3 id="modal-title">Add Web App</h3>
+      <form id="modal-form" class="modal-form">
+        <div class="input-group">
+          <label for="modal-name">Name</label>
+          <input type="text" id="modal-name" placeholder="e.g. Super Productivity" required />
+        </div>
+        <div class="input-group">
+          <label for="modal-url">URL</label>
+          <input type="url" id="modal-url" placeholder="http://192.168.1.100:8080" required />
+        </div>
+        <div class="input-group">
+          <label>Icon</label>
+          <div id="icon-picker" class="icon-picker">
+            <!-- JS injects icon options -->
+          </div>
+        </div>
+        <input type="hidden" id="modal-id" value="" />
+        <input type="hidden" id="modal-icon" value="default" />
+        <div class="modal-actions">
+          <button type="button" id="btn-modal-cancel" class="btn btn-outline">Cancel</button>
+          <button type="submit" id="btn-modal-save" class="btn btn-primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SCRIPTS                                                               -->
+  <!-- ===================================================================== -->
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

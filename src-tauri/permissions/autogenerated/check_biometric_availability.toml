@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-check-biometric-availability"
+description = "Enables the check_biometric_availability command without any pre-configured scope."
+commands.allow = ["check_biometric_availability"]
+
+[[permission]]
+identifier = "deny-check-biometric-availability"
+description = "Denies the check_biometric_availability command without any pre-configured scope."
+commands.deny = ["check_biometric_availability"]
